@@ -57,8 +57,8 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-        // Display a demonstration confirmation
-        appointmentMessage.className = "appointment-message success";
+        //  Display a demonstration confirmation
+        appointmentMessage.className = "appointment-message success" ;
 
         appointmentMessage.textContent =
             "Thank you, " + patientName +
