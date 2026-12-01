@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health News & Tips | MediCare Plus</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <span><i class="bi bi-telephone-fill"></i> +256 700 000 000</span>
+            <span><i class="bi bi-clock-fill"></i> Open 24 Hours</span>
+            <span><i class="bi bi-envelope-fill"></i> info@medicareplus.com</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill"></i> MediCare Plus
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Our Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="health-news.html">Health News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary-custom" href="appointments.html">Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <p class="section-label">HEALTH INFORMATION CENTRE</p>
+            <h1>Health News & Tips</h1>
+            <p>Stay informed. Stay healthy. Make better decisions about your wellbeing.</p>
+            <div class="breadcrumb-links">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Health News</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="section-padding health-featured-section">
+        <div class="container">
+
+            <div class="featured-article-card">
+                <div class="featured-article-image">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1100&q=85"
+                        alt="Healthcare professional consulting a patient">
+                    <span class="featured-label">FEATURED ARTICLE</span>
+                </div>
+
+                <div class="featured-article-content">
+                    <span class="article-category">HEALTH & WELLNESS</span>
+                    <h2>Building Healthy Habits for a Better Life</h2>
+                    <p>
+                        Healthy living involves making informed choices every day.
+                        Regular physical activity, balanced nutrition, sufficient
+                        sleep and routine health check-ups all contribute to
+                        maintaining overall wellbeing.
+                    </p>
+
+                    <div class="article-meta">
+                        <span><i class="bi bi-calendar3"></i> Health Education</span>
+                        <span><i class="bi bi-clock"></i> 5 min read</span>
+                    </div>
+
+                    <a href="#latestArticles" class="btn btn-primary-custom">
+                        Explore Health Articles <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Health Categories -->
+    <section class="health-category-section">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="section-label">EXPLORE TOPICS</span>
+                <h2 class="section-heading">Health Information Categories</h2>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-6 col-md-3">
+                    <a href="#latestArticles" class="health-category-card">
+                        <i class="bi bi-heart-pulse"></i>
+                        <h5>General Health</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#latestArticles" class="health-category-card">
+                        <i class="bi bi-apple"></i>
+                        <h5>Nutrition</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#latestArticles" class="health-category-card">
+                        <i class="bi bi-activity"></i>
+                        <h5>Fitness</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#latestArticles" class="health-category-card">
+                        <i class="bi bi-people"></i>
+                        <h5>Family Health</h5>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="section-padding health-articles-section" id="latestArticles">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="section-label">HEALTH EDUCATION</span>
+                <h2 class="section-heading">Latest Health Articles</h2>
+                <p class="section-description mx-auto">
+                    Explore useful information to help you and your family
+                    maintain a healthier lifestyle.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Article 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"
+                                alt="Healthy balanced meal">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">NUTRITION</span>
+                            <h3>Why Balanced Nutrition Matters</h3>
+                            <p>
+                                Learn how eating a variety of nutritious foods
+                                supports growth, energy and general wellbeing.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 4 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80"
+                                alt="Person jogging outdoors">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">FITNESS</span>
+                            <h3>Benefits of Regular Physical Activity</h3>
+                            <p>
+                                Discover how regular movement can support heart
+                                health, strength and mental wellbeing.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 5 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=80"
+                                alt="Doctor providing healthcare consultation">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">PREVENTIVE CARE</span>
+                            <h3>Importance of Regular Health Check-ups</h3>
+                            <p>
+                                Understand how routine medical check-ups can
+                                help identify potential health concerns early.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 4 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80"
+                                alt="Person relaxing in a peaceful environment">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">MENTAL WELLNESS</span>
+                            <h3>Taking Care of Your Mental Wellbeing</h3>
+                            <p>
+                                Explore practical ways to manage everyday stress,
+                                maintain social connections and seek support.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 5 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=800&q=80"
+                                alt="Healthcare professional examining a patient">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">FAMILY HEALTH</span>
+                            <h3>Keeping Children Healthy and Active</h3>
+                            <p>
+                                Learn about the importance of good nutrition,
+                                immunisation, sleep and routine child health care.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 4 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="health-article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=800&q=80"
+                                alt="Glass of drinking water">
+                        </div>
+
+                        <div class="article-content">
+                            <span class="article-category">HEALTHY LIVING</span>
+                            <h3>Why Staying Hydrated Is Important</h3>
+                            <p>
+                                Understand the role of water in regulating body
+                                temperature and supporting normal body functions.
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="bi bi-clock"></i> 3 min read</span>
+                                <span>Health Education</span>
+                            </div>
+                            <a href="#healthTips" class="article-read-more">
+                                Read Health Tips <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Health Tips -->
+    <section class="section-padding health-tips-section" id="healthTips">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="section-label">SMALL STEPS, BIG DIFFERENCE</span>
+                <h2 class="section-heading">Simple Daily Health Tips</h2>
+                <p class="section-description mx-auto">
+                    Build healthy habits through simple and consistent daily actions.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="health-tip-card">
+                        <i class="bi bi-droplet-half"></i>
+                        <h5>Drink Safe Water</h5>
+                        <p>Drink safe water regularly and maintain good hydration.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="health-tip-card">
+                        <i class="bi bi-bicycle"></i>
+                        <h5>Stay Active</h5>
+                        <p>Include regular physical activity in your daily routine.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="health-tip-card">
+                        <i class="bi bi-egg-fried"></i>
+                        <h5>Eat Well</h5>
+                        <p>Choose a balanced diet with a variety of nutritious foods.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="health-tip-card">
+                        <i class="bi bi-moon-stars"></i>
+                        <h5>Get Enough Sleep</h5>
+                        <p>Maintain a regular sleep routine and allow time to rest.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="health-newsletter-section">
+        <div class="container">
+            <div class="newsletter-content text-center">
+                <i class="bi bi-envelope-paper-heart"></i>
+                <h2>Stay Updated with Health Information</h2>
+                <p>
+                    Subscribe to our demonstration newsletter for health tips
+                    and educational updates.
+                </p>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail"
+                        placeholder="Enter your email address" required>
+                    <button type="submit">
+                        Subscribe <i class="bi bi-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div id="newsletterMessage" class="newsletter-message"
+                    role="status" aria-live="polite"></div>
+
+                <small>This is a demonstration subscription. No email will be sent or stored.</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment CTA -->
+    <section class="appointment-section">
+        <div class="container text-center">
+            <h2>Your Health Deserves Attention</h2>
+            <p>Speak to our healthcare team and take the next step towards better health.</p>
+            <a href="appointments.html" class="btn appointment-btn">
+                Book an Appointment <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <h4 class="footer-brand">
+                        <i class="bi bi-heart-pulse-fill"></i> MediCare Plus
+                    </h4>
+                    <p>
+                        Your health, our priority. Providing compassionate and
+                        professional healthcare services.
+                    </p>
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Our Doctors</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+                    <h5>Patient Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="appointments.html">Book Appointment</a></li>
+                        <li><a href="patient-portal.html">Patient Portal</a></li>
+                        <li><a href="health-news.html">Health News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contact Us</h5>
+                    <p><i class="bi bi-telephone"></i> +256 700 000 000</p>
+                    <p><i class="bi bi-envelope"></i> info@medicareplus.com</p>
+                    <p><i class="bi bi-geo-alt"></i> Kampala, Uganda</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MediCare Plus. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

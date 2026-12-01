@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Portal | MediCare Plus</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <span><i class="bi bi-telephone-fill"></i> +256 700 000 000</span>
+            <span><i class="bi bi-clock-fill"></i> Open 24 Hours</span>
+            <span><i class="bi bi-envelope-fill"></i> info@medicareplus.com</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill"></i> MediCare Plus
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Our Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="health-news.html">Health News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary-custom" href="appointments.html">Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <p class="section-label">PATIENT SERVICES</p>
+            <h1>Patient Portal</h1>
+            <p>Access your healthcare services through one convenient platform.</p>
+            <div class="breadcrumb-links">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Patient Portal</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portal Section -->
+    <section class="section-padding patient-portal-section">
+        <div class="container">
+
+            <!-- Demonstration Notice -->
+            <div class="portal-demo-notice">
+                <i class="bi bi-info-circle-fill"></i>
+                <span>
+                    Demonstration portal: use the sample login details displayed below.
+                    Do not enter real patient information.
+                </span>
+            </div>
+
+            <!-- Login Area -->
+            <div class="portal-login-wrapper" id="portalLogin">
+
+                <div class="portal-login-image">
+                    <div class="portal-image-content">
+                        <i class="bi bi-heart-pulse-fill"></i>
+                        <h2>Your Health, Within Reach.</h2>
+                        <p>
+                            Access your patient services, manage appointments
+                            and stay connected with MediCare Plus.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portal-login-form">
+                    <div class="portal-form-icon">
+                        <i class="bi bi-person-circle"></i>
+                    </div>
+
+                    <h2>Welcome Back</h2>
+                    <p class="portal-subtitle">Sign in to your patient account.</p>
+
+                    <form id="patientLoginForm">
+
+                        <div class="mb-3">
+                            <label for="portalEmail" class="form-label">Email Address</label>
+                            <div class="portal-input-group">
+                                <i class="bi bi-envelope"></i>
+                                <input type="email" id="portalEmail"
+                                    class="form-control"
+                                    placeholder="Enter your email address" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="portalPassword" class="form-label">Password</label>
+                            <div class="portal-input-group">
+                                <i class="bi bi-lock"></i>
+                                <input type="password" id="portalPassword"
+                                    class="form-control"
+                                    placeholder="Enter your password" required>
+                                <button type="button" class="password-toggle"
+                                    id="togglePortalPassword"
+                                    aria-label="Show password">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="portalLoginMessage" class="portal-login-message"
+                            role="alert" aria-live="polite"></div>
+
+                        <button type="submit" class="btn btn-primary-custom portal-login-btn">
+                            Sign In <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </form>
+
+                    <div class="sample-login-details">
+                        <h6><i class="bi bi-lightbulb"></i> Demo Login Details</h6>
+                        <p>Email: <strong>patient@demo.com</strong></p>
+                        <p>Password: <strong>123456</strong></p>
+                    </div>
+
+                    <p class="portal-login-footer">
+                        Need assistance? <a href="contact.html">Contact our support team</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Patient Dashboard -->
+            <div class="patient-dashboard" id="patientDashboard">
+
+                <div class="dashboard-welcome">
+                    <div>
+                        <span class="section-label">PATIENT DASHBOARD</span>
+                        <h2>Welcome, Alex Morgan!</h2>
+                        <p>Here is an overview of your demonstration patient account.</p>
+                    </div>
+
+                    <button type="button" class="btn btn-outline-danger"
+                        id="portalLogout">
+                        <i class="bi bi-box-arrow-right"></i> Logout
+                    </button>
+                </div>
+
+                <!-- Dashboard Summary Cards -->
+                <div class="row g-4 dashboard-summary">
+
+                    <div class="col-md-4">
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon">
+                                <i class="bi bi-calendar-check"></i>
+                            </div>
+                            <h3>01</h3>
+                            <p>Upcoming Appointment</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon">
+                                <i class="bi bi-file-medical"></i>
+                            </div>
+                            <h3>04</h3>
+                            <p>Medical Records</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon">
+                                <i class="bi bi-person-badge"></i>
+                            </div>
+                            <h3>01</h3>
+                            <p>Assigned Doctor</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row g-4 mt-2">
+
+                    <!-- Patient Information -->
+                    <div class="col-lg-5">
+                        <div class="dashboard-panel">
+                            <div class="dashboard-panel-heading">
+                                <h4>Patient Information</h4>
+                                <i class="bi bi-person-vcard"></i>
+                            </div>
+
+                            <div class="patient-profile">
+                                <div class="patient-avatar">
+                                    <i class="bi bi-person-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Alex Morgan</h5>
+                                    <span>Demo Patient</span>
+                                </div>
+                            </div>
+
+                            <div class="patient-detail-row">
+                                <span>Patient ID</span>
+                                <strong>MC-2026-001</strong>
+                            </div>
+
+                            <div class="patient-detail-row">
+                                <span>Email Address</span>
+                                <strong>patient@demo.com</strong>
+                            </div>
+
+                            <div class="patient-detail-row">
+                                <span>Phone Number</span>
+                                <strong>+256 700 111 222</strong>
+                            </div>
+
+                            <div class="patient-detail-row">
+                                <span>Account Status</span>
+                                <span class="patient-status">Active (Demo)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Appointment -->
+                    <div class="col-lg-7">
+                        <div class="dashboard-panel">
+                            <div class="dashboard-panel-heading">
+                                <h4>Upcoming Appointment</h4>
+                                <i class="bi bi-calendar-event"></i>
+                            </div>
+
+                            <div class="upcoming-appointment">
+                                <div class="appointment-date-box">
+                                    <span>DEC</span>
+                                    <strong>15</strong>
+                                </div>
+
+                                <div class="upcoming-appointment-details">
+                                    <h5>General Consultation</h5>
+                                    <p><i class="bi bi-person-badge"></i> Dr. James Wilson</p>
+                                    <p><i class="bi bi-clock"></i> 10:00 AM</p>
+                                    <span class="appointment-status">Scheduled (Demo)</span>
+                                </div>
+                            </div>
+
+                            <a href="appointments.html" class="dashboard-action-link">
+                                Request an Appointment <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Quick Access -->
+                <div class="dashboard-panel quick-access-panel">
+                    <div class="dashboard-panel-heading">
+                        <h4>Quick Access</h4>
+                        <span>Explore patient services</span>
+                    </div>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-4">
+                            <a href="appointments.html" class="quick-access-card">
+                                <i class="bi bi-calendar-plus"></i>
+                                <h5>Book Appointment</h5>
+                                <p>Request a consultation.</p>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4">
+                            <a href="services.html" class="quick-access-card">
+                                <i class="bi bi-hospital"></i>
+                                <h5>Medical Services</h5>
+                                <p>Explore available services.</p>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4">
+                            <a href="contact.html" class="quick-access-card">
+                                <i class="bi bi-headset"></i>
+                                <h5>Contact Support</h5>
+                                <p>Get assistance from our team.</p>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <p class="dashboard-disclaimer">
+                    <i class="bi bi-shield-exclamation"></i>
+                    All patient information and appointments shown here are fictional
+                    demonstration data. This portal does not provide access to real
+                    medical records.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <h4 class="footer-brand">
+                        <i class="bi bi-heart-pulse-fill"></i> MediCare Plus
+                    </h4>
+                    <p>
+                        Your health, our priority. Providing compassionate and
+                        professional healthcare services.
+                    </p>
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Our Doctors</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+                    <h5>Patient Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="appointments.html">Book Appointment</a></li>
+                        <li><a href="patient-portal.html">Patient Portal</a></li>
+                        <li><a href="health-news.html">Health News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contact Us</h5>
+                    <p><i class="bi bi-telephone"></i> +256 700 000 000</p>
+                    <p><i class="bi bi-envelope"></i> info@medicareplus.com</p>
+                    <p><i class="bi bi-geo-alt"></i> Kampala, Uganda</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MediCare Plus. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
